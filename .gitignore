@@ -1,0 +1,10 @@
+.env*
+node_modules/
+assets-roh/
+.DS_Store
+konzepte/**/*.png
+konzepte/**/*.jpg
+konzepte/*.jpg
+vorschau/
+site/
+abnahme/shots/
