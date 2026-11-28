@@ -57,7 +57,7 @@ def leiste():
     nav = ''.join(f'<a href="{d}.html"><small>{n:02d}</small>{E(t)}</a>' for n, d, t, k, b in PL)
     return f'''<header class="kopf"><a class="logo" href="index.html" aria-label="DREHMOMENT Kfz-Meisterbetrieb, Startseite"><i></i><b>DREHMOMENT</b><small>Kfz-Meisterbetrieb</small></a>
 <nav class="haupt"><a href="index.html#halle">Die Halle</a><a href="index.html#faellig">Was ist fällig?</a><a href="karriere.html">Karriere</a><a href="index.html#stimmen">Stimmen</a><a href="kontakt.html">Kontakt</a></nav>
-<a class="knopf klein" href="index.html#termin">Termin buchen</a><button class="burger" data-menue aria-label="Menü öffnen"><span></span></button></header>
+<a class="knopf klein" href="index.html#termin">Termin<span class="lang"> buchen</span></a><button class="burger" data-menue aria-label="Menü öffnen"><span></span></button></header>
 <div class="menue" aria-label="Menü"><button class="zu" aria-label="Menü schließen">×</button><nav><a href="index.html#halle"><small>00</small>Die Halle von oben</a>{nav}<a href="index.html#stimmen"><small>10</small>Stimmen</a><a href="kontakt.html"><small>11</small>Kontakt &amp; Anfahrt</a></nav>
 <aside><h3>Auto macht Geräusche? Leuchte an?</h3><p>Termin in einer Minute, Rückruf am selben Tag.</p><a class="knopf" href="index.html#termin">Termin buchen</a><a class="zeile" href="#" data-modal="m-job">In 60 Sekunden bewerben →</a></aside></div>'''
 
@@ -131,9 +131,9 @@ def startseite():
     s += zwischen('z1', 2, 'unterm-auto', 'Runter auf Kniehöhe. Platz 2.')
     # K4 Film 2
     s += film_kap('unten', 'f2', 'unterm-auto', 'Drohne fliegt unter einem Auto auf der Hebebühne durch', 340, f'''
-{tag(0.02, 0.3, 'Bremsen', 'links', 'bremsen.html', '<p>Bremsen gehören zu den häufigsten Mängeln bei der Hauptuntersuchung. Wir messen Scheibe und Belag und zeigen Ihnen das Foto, bevor wir tauschen.</p>')}
-{tag(0.32, 0.6, 'Achsvermessung', 'rechts', 'achse-kalibrierung.html', '<p>Vier Kameras, ein Laser, Werte auf ein Hundertstel Grad. Danach läuft das Auto geradeaus und die Reifen halten länger.</p>')}
-{tag(0.64, 1, 'Diagnose', 'links', 'diagnose.html', '<p>Wir lesen den Fehlerspeicher aus, messen nach und erklären Ihnen in einem Satz, was die Leuchte bedeutet.</p>')}
+{tag(0.02, 0.2, 'Bremsen', 'links', 'bremsen.html', '<p>Bremsen gehören zu den häufigsten Mängeln bei der Hauptuntersuchung. Wir messen Scheibe und Belag und zeigen Ihnen das Foto, bevor wir tauschen.</p>')}
+{tag(0.24, 0.52, 'Achsvermessung', 'rechts', 'achse-kalibrierung.html', '<p>Vier Kameras, ein Laser, Werte auf ein Hundertstel Grad. Danach läuft das Auto geradeaus und die Reifen halten länger.</p>')}
+{tag(0.6, 1, 'Diagnose', 'links', 'diagnose.html', '<p>Wir lesen den Fehlerspeicher aus, messen nach und erklären Ihnen in einem Satz, was die Leuchte bedeutet.</p>')}
 <div class="daten" data-t="0.7-1"><span class="kicker">TÜV-Report 2026</span><div class="zahl"><b data-zahl="21.5" data-komma="1">21,5</b><span>% der Pkw fielen bei der HU mit erheblichen oder gefährlichen Mängeln durch</span></div>
 <div class="balken" data-balken><div><span>3 Jahre</span><i style="--w:21%"></i><b>≈ 6 %</b></div><div><span>10 Jahre</span><i style="--w:82%"></i><b>≈ 23 %</b></div><div><span>über 12 Jahre</span><i style="--w:100%"></i><b>≈ 28 %</b></div></div>
 <p class="quelle">Mängelquote nach Fahrzeugalter: TÜV-Report 2026, Auswertung TÜV NORD · ca. 9,5 Mio. Prüfungen 07/2024–06/2025</p></div>''')
@@ -152,7 +152,7 @@ def startseite():
 <ul class="kinetik"><li>Feste Crew</li><li>Hochvolt-Schein auf unsere Kosten</li><li>Freitag um 14 Uhr Feierabend</li><li>Eigener Werkzeugwagen</li></ul>
 <div class="reihe"><button class="knopf" data-modal="m-job">In 60 Sekunden bewerben</button><a class="knopf hohl" href="karriere.html">Alles zu Platz 9</a></div></div>
 <div class="daten rechts-unten" data-t="0.1-0.42"><span class="kicker">Ausbildung 2024</span><div class="zahl"><b data-zahl="25221">25.221</b><span>neue Ausbildungsverträge Kfz-Mechatronik, so viele wie seit 20 Jahren nicht</span></div><div class="zahl klein"><b data-zahl="6.2" data-komma="1">6,2</b><span>% davon Frauen. Das ändern wir gern.</span></div><p class="quelle">ZDK, Stichtag 30.9.2024 · Frauenanteil: BIBB</p></div>
-{tag(0.55, 0.85, 'Feierabend', 'rechts', None, '<p>Durchs Rolltor raus: Ihr Auto ist fertig, gewaschen, mit Foto-Bericht.</p>')}''')
+{tag(0.58, 0.95, 'Feierabend', 'rechts', None, '<p>Durchs Rolltor raus: Ihr Auto ist fertig, gewaschen, mit Foto-Bericht.</p>')}''')
     # K7 Stimmen
     s += '''<section class="stimmen" id="stimmen"><div class="innen"><span class="kicker">Stimmen · an der Wand neben der Annahme</span><h2>Was Kund:innen <em>an die Wand</em> pinnen.</h2>
 <div class="noten"><div class="note"><b data-zahl="4.9" data-komma="1">4,9</b><span class="sterne" style="--s:4.9"></span><small>Google · Beispiel</small></div><div class="note"><b data-zahl="212">212</b><span>Bewertungen</span><small>Beispiel</small></div><div class="note"><b data-zahl="96">96</b><span>% würden wiederkommen</span><small>Beispiel</small></div></div>

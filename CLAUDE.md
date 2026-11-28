@@ -18,7 +18,7 @@ Keine projektspezifischen aktiv.
 1 Storyboards (3 Varianten) → Eugens Wahl → 2 Motivliste, 4K-Bilder → 3 Video-Drafts → 4 Seite bauen → 5 Endrender 2K (OK) → 6 Prüfung + Pages.
 
 ## 8. Offene Fragen
-Neubau 28.11.: Wahl zwischen V7 1 Durchflug, 2 Makro, 3 Zurückgespult (vorschau/v7).
+Keine. Neubau 28.11.: V7-1 „Durchflug“ gewählt, Bau in `neu/` (Vorschau-Port 4425, `tools/serve8.py`), Repo Engelstraenen/drehmoment-site, Pages engelstraenen.github.io/drehmoment-site/. Filme F1–F4 (Dreamina Seedance 2.5, 15 s) laufen, danach 4K-Upscale + Abnahme.
 
 ## 9. Entschieden
 - 28.11.2026 Neubau als „Banger-Seite“ (Koordination). Eugen: helle neutrale Farben, Leistungsbreite zeigen, kein Wiederhol-Aufbau (V5 dunkel/neon verworfen) → V6-Storyboards.

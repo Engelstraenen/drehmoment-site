@@ -1,9 +1,9 @@
-[{"id":"anflug","p":0.02,"t":"Anflug über der Stadt","a":"wie Storyboard: Sonnenaufgang, Dach mit Lichtband, Titel oben links"},
- {"id":"anflug","p":0.97,"t":"Durchs Dachfenster in die Halle","a":"Film endet von oben über der Halle, danach Hallenplan mit 9 Plätzen"},
- {"id":"unten","p":0.12,"t":"Unterm Auto · Bremsen","a":"Etikett Bremsen + Infokarte"},
- {"id":"unten","p":0.45,"t":"Achsvermessung","a":"Etikett Achsvermessung"},
- {"id":"unten","p":0.85,"t":"Diagnose","a":"Etikett Diagnose + TÜV-Report-Balken"},
- {"id":"reifen-hv","p":0.18,"t":"Reifenhotel","a":"Etikett Reifenhotel + Profiltiefen-Regler"},
- {"id":"reifen-hv","p":0.85,"t":"E-Auto","a":"Etikett E-Auto + KBA-Zahlen"},
- {"id":"platz-9","p":0.15,"t":"Platz 9 ist frei. Für dich.","a":"Recruiting-Karte mit Kinetik-Typo und 60-s-Bewerbung"},
- {"id":"termin","p":0.0,"t":"Termin buchen","a":"Vorplatz am Abend + Buchungs-Widget"}]
+[{"id":"anflug","p":0.02,"t":"Anflug über der Stadt","a":"Wie im Storyboard: Abendsonne statt Morgenlicht, Dach mit Lichtband, Titel oben links. Film F1 (15 s, ein Zug) läuft beim Laden kurz an."},
+ {"id":"anflug","p":0.97,"t":"Durchs Dachfenster in die Halle","a":"Wie im Storyboard: Drohne taucht durchs Oberlicht und endet in der Draufsicht. Danach folgt der Hallenplan mit 9 Plätzen und Fälligkeits-Rechner."},
+ {"id":"unten","p":0.12,"t":"Unterm Auto · Bremsen","a":"Wie im Storyboard: Flug auf Kniehöhe unter der Hebebühne, Mechaniker an der Bremse, Etikett Bremsen."},
+ {"id":"unten","p":0.45,"t":"Achsvermessung","a":"Wie im Storyboard: Kamerahalter an den Rädern, rote Laserlinien am Boden."},
+ {"id":"unten","p":0.85,"t":"Diagnose","a":"Abweichung: Am Ende von F2 ist eine kleine Drohne im Bild zu sehen (Seedance hat das Wort wörtlich genommen). Tablet-Diagnose und TÜV-Report-Balken sind wie geplant."},
+ {"id":"reifen-hv","p":0.18,"t":"Reifenhotel","a":"Wie im Storyboard: Flug durch den Reifengang mit Profiltiefen-Regler."},
+ {"id":"reifen-hv","p":0.85,"t":"E-Auto","a":"Wie im Storyboard: Hochvolt-Platz mit Absperrkette, orange Kabel, Isolierhandschuhe, KBA-Zahlen."},
+ {"id":"platz-9","p":0.15,"t":"Platz 9 ist frei. Für dich.","a":"Wie im Storyboard: junge Crew am neuen Werkzeugwagen. Die Recruiting-Karte mit Kinetik-Typo und Bewerbung in 60 s liegt links darüber."},
+ {"id":"termin","p":0.0,"t":"Termin buchen","a":"Vorplatz am Abend mit Buchungs-Widget. F4 fliegt vorher durchs Rolltor auf den Vorplatz, F4 wurde einmal neu erzeugt (Version 1 hatte eine Drohne im Bild)."}]

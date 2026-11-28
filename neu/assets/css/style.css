@@ -172,9 +172,12 @@ summary::after{content:"+";color:var(--or2);font-size:1.3em;line-height:.8}detai
  .daten,.profil{left:16px;right:16px;width:auto;top:84px}.daten.rechts-unten{top:84px;bottom:auto}
  .hero-text{left:16px;right:16px;top:84px;background:rgba(244,243,240,.84);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:18px 18px 16px;border-radius:var(--r)}.termin .hg::after{background:linear-gradient(180deg,rgba(35,38,42,.82),rgba(35,38,42,.6) 60%,rgba(35,38,42,.4))}.platz span{display:none}.plan-gross{border-radius:10px}.hud{width:130px;left:10px;bottom:10px}
 }
-@media (max-width:600px){.zettelwand{grid-template-columns:1fr}.kopf{inset:8px 8px auto}.logo small{display:none}.kopf .knopf.klein{padding:0 14px;font-size:14px}
+@media (max-width:600px){.zettelwand{grid-template-columns:1fr}.kopf{inset:8px 8px auto;gap:8px;padding-left:12px}.kopf .logo{min-width:0;flex:0 1 auto;overflow:hidden}.kopf .knopf.klein{flex:0 0 auto}.logo small{display:none}.kopf .knopf.klein{padding:0 14px;font-size:14px}
  .daten .zahl b{font-size:36px}.marke{padding:16px 16px 10px}.marke p{font-size:15px}.daten{padding:16px}.balken div{grid-template-columns:78px 1fr 46px;font-size:13px}.fuss .spalten{grid-template-columns:1fr}
  .film [data-t].marke.links + .daten{display:none}}
 @media (max-height:500px) and (orientation:landscape){.marke,.daten,.profil{max-height:70vh;overflow:auto;top:70px!important;bottom:auto!important}.marke.links,.daten{width:min(360px,46vw);left:16px;right:auto}.marke.rechts,.daten.rechts-unten,.profil{left:auto;right:16px;width:min(360px,46vw)}
  .marke.breit .kinetik{display:none}.marke.breit .riesig{font-size:28px}.hero-text{top:70px}.hero-text h1{font-size:34px}.hero-text p{display:none}.hud{display:none}.u-hero{grid-template-columns:1fr 1fr}.u-bild{height:auto}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:600px){.kopf .logo b{font-size:15px;font-stretch:112%}.kopf .logo i{width:18px;height:18px;flex:0 0 18px}.kopf .logo{gap:7px}}
+@media (max-width:430px){.kopf .knopf.klein .lang{display:none}}
+.daten .zahl{flex-wrap:wrap;row-gap:4px}.daten .zahl>span,.daten .zahl>small{min-width:0;flex:1 1 140px}
