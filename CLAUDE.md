@@ -18,9 +18,10 @@ Keine projektspezifischen aktiv.
 1 Storyboards (3 Varianten) → Eugens Wahl → 2 Motivliste, 4K-Bilder → 3 Video-Drafts → 4 Seite bauen → 5 Endrender 2K (OK) → 6 Prüfung + Pages.
 
 ## 8. Offene Fragen
-Keine. Neubau 28.11.: V7-1 „Durchflug“ gewählt, Bau in `neu/` (Vorschau-Port 4425, `tools/serve8.py`), Repo Engelstraenen/drehmoment-site, Pages engelstraenen.github.io/drehmoment-site/. Filme F1–F4 (Dreamina Seedance 2.5, 15 s) laufen, danach 4K-Upscale + Abnahme.
+Keine. Neubau 28.11.: V7-1 „Durchflug“ gewählt, Bau in `neu/` (Vorschau-Port 4425, `tools/serve8.py`), Repo Engelstraenen/drehmoment-site, Pages engelstraenen.github.io/drehmoment-site/. Fertig 29.11.2026: Filme F1–F4 (Seedance 2.5, 15 s, aus 720p auf 4K hochgerechnet), Abnahme https://claude.ai/artifact/H6qtD7FBTCagabAXfd4w6v.
 
 ## 9. Entschieden
+- 29.11.2026 Neubau „Durchflug“ fertig + veröffentlicht (gh-pages b02c63c). F4 neu ohne sichtbare Drohne, in Prompts „first-person camera“ statt „drone“.
 - 28.11.2026 Neubau als „Banger-Seite“ (Koordination). Eugen: helle neutrale Farben, Leistungsbreite zeigen, kein Wiederhol-Aufbau (V5 dunkel/neon verworfen) → V6-Storyboards.
 - 24.11.2026 Eugen (über Sitzung „Seedance 7-Tage“): Video-Drafts auf Dreamina Seedance 2.5 720P Unlimited, 8 s. DMSD-A (Hebebühne, eingebaut), DMSD-B (Bremsscheibe, eingebaut), DMSD-C (Karriere, läuft). Film A versehentlich ca. 120 Dreamina-Credits (Schalter sprang aus).
 - 24.11.2026 Eugen: Wan-Qualität „voll arsch“ → Filme nur noch MiniMax H3 (Draft Unlimited 768P, Endrender 2K). Film A neu als DMFA-4.
