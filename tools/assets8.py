@@ -8,6 +8,7 @@ SRC = os.path.join(HERE, 'assets-roh', 'v8'); OUT = os.path.join(HERE, 'neu', 'a
 CACHE = os.path.join(SRC, '.cache.json')
 # ID -> (name, breiten)
 MAP = {
+ 'Z1': ('z1-gang', (960, 1280, 1920, 2560, 3584)), 'Z2': ('z2-reifentuer', (960, 1280, 1920, 2560, 3584)), 'Z3': ('z3-platz9', (960, 1280, 1920, 2560, 3584)),
  'S1': ('anflug', (960, 1280, 1920, 2560, 3584)), 'S2': ('unterm-auto', (960, 1280, 1920, 2560)),
  'S3': ('reifenhotel', (960, 1280, 1920, 2560)), 'S4': ('platz9', (960, 1280, 1920, 2560)),
  'S5': ('vorplatz', (960, 1280, 1920, 2560)), 'M0': ('halle', (960, 1280, 1920, 2560, 3584)),

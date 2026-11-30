@@ -94,10 +94,15 @@ def tag(t0, t1, txt, pos, link=None, extra=''):
     a = f'<a class="mehr" href="{link}">Mehr zu {E(txt)}</a>' if link else ''
     return f'<div class="marke {pos}" data-t="{t0}-{t1}"><span class="etikett">{E(txt)}</span>{extra}{a}</div>'
 
+# Übergänge: je eigenes Foto aus anderer Perspektive + eigene Kamerabewegung (Eugen 30.11.: nicht 3x dasselbe Hallenbild)
+# (bild, Ziel x%, y%, Bewegung dx, dy in % der Bildbreite, Zoom-Faktor)
+ZW = {'z1': ('z1-gang', 47, 40, 0, -5, 3.4), 'z2': ('z2-reifentuer', 45, 34, 4, 3, 4.0), 'z3': ('z3-platz9', 74, 45, -18, -4, 3.0)}
 def zwischen(kid, ziel, poster_naechst, text):
-    """Hallenplan zoomt in Platz <ziel> und blendet ins Startbild des nächsten Films"""
-    x, y = HOT[ziel]
-    return f'''<section class="zwischen" id="{kid}" style="--zx:{x}%;--zy:{y}%"><div class="buehne"><div class="plan">{img('halle', 'Hallenplan von oben', hoch=False)}<span class="ziel" style="left:{x}%;top:{y}%">{ziel}</span></div>
+    """Eigenes Perspektiv-Foto fährt auf Platz <ziel> zu und blendet ins Startbild des nächsten Films"""
+    bild, x, y, dx, dy, k = ZW[kid]
+    if not hat(bild):  # Rückfall: Hallenplan
+        bild, (x, y), dx, dy, k = 'halle', HOT[ziel], 0, 0, 5
+    return f'''<section class="zwischen" id="{kid}" style="--zx:{x}%;--zy:{y}%;--dx:{dx}%;--dy:{dy}%;--zk:{k}"><div class="buehne"><div class="plan">{img(bild, text, hoch=False)}<span class="ziel" style="left:{x}%;top:{y}%">Platz {ziel}</span></div>
 <div class="naechst">{img(poster_naechst, '', hoch=True)}</div><p class="zt">{text}</p></div></section>'''
 
 def startseite():
