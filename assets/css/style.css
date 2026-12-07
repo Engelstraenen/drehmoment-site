@@ -186,3 +186,12 @@ summary::after{content:"+";color:var(--or2);font-size:1.3em;line-height:.8}detai
 .zwischen .ziel{width:auto;height:auto;padding:10px 18px;border-radius:999px;font:800 clamp(16px,1.6vw,22px) var(--disp);white-space:nowrap}
 .zwischen .plan{transform:translate(calc(var(--mx,0%) + var(--p,0)*var(--dx,0%)),calc(var(--p,0)*var(--dy,0%))) scale(calc(1 + var(--p,0)*var(--p,0)*(var(--zk,5) - 1)))}
 @media (max-aspect-ratio:1/1){.zwischen .plan{--mx:calc(50% - var(--zx));--dx:0%}}
+
+/* Handy-Nachrüstung 07.12.2026: Schrift ≥ 14 px, Tipp-Flächen ≥ 44 px (kein Redesign) */
+@media (max-width:900px),(max-height:500px) and (orientation:landscape){
+  .kicker,.quelle,p.klein,small,label,figcaption,.logo small,.fuss h4{font-size:14px!important}
+  .logo{min-height:44px}
+  a.zeile{display:inline-flex;align-items:center;min-height:44px}
+  .menue aside .zeile{display:flex}
+  .pk{width:44px;height:44px;font-size:16px}
+}

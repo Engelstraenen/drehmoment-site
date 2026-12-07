@@ -2,6 +2,8 @@
 (() => {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const klein = matchMedia('(max-width: 800px)').matches;
+// Filme: Handy hochkant bekommt die 9:16-Datei, Handy quer die Desktop-Datei
+const hoch = matchMedia('(max-width: 800px) and (min-height: 501px)').matches;
 const fmt = (n, k = 0) => n.toLocaleString('de-DE', { minimumFractionDigits: k, maximumFractionDigits: k });
 
 // Farbwelt testen: ?farbe=hell|nacht
@@ -16,7 +18,7 @@ menue && $$('a', menue).forEach(a => a.addEventListener('click', () => menue.cla
 // ---------- Scroll-Filme ----------
 const filme = $$('.film').map(sec => {
   const v = $('video', sec), bars = $('.fortschritt-film', sec);
-  if (v) { const lade = () => { if (v.getAttribute('src')) return; v.src = klein ? v.dataset.srcM : v.dataset.srcD; v.load(); v.addEventListener('loadeddata', () => v.classList.add('da'), { once: true }); };
+  if (v) { const lade = () => { if (v.getAttribute('src')) return; v.src = hoch ? v.dataset.srcM : v.dataset.srcD; v.load(); v.addEventListener('loadeddata', () => v.classList.add('da'), { once: true }); };
     // nur Film 1 sofort, die anderen erst kurz bevor man hinscrollt (schneller erster Aufbau)
     if (sec === document.querySelector('.film') || !('IntersectionObserver' in window)) lade();
     else { const o = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { o.disconnect(); lade(); } }, { rootMargin: '150% 0px' }); o.observe(sec); } }
